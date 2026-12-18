@@ -1,0 +1,14 @@
+network = "testnet"
+agent_id = "agent-default"
+
+[limits]
+max_per_tx_xlm = 5.0
+daily_cap_xlm = 25.0
+
+[allowlist]
+destinations = []
+x402_domains = []
+
+[controls]
+require_dry_run_above_xlm = 2.0
+revoked = false

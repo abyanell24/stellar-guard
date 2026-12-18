@@ -1,0 +1,14 @@
+stellar-guard/
+├── PRD.md
+├── AGENTS.md
+├── README.md
+├── policy.example.toml
+├── src/
+│   ├── main.rs
+│   ├── cli.rs          # argument parsing & --json output
+│   ├── policy.rs       # TOML loader, limit/allowlist evaluator, unit tests
+│   ├── guard_x402.rs   # x402/MPP validation + explicit stub mode
+│   ├── stellar.rs      # Stellar CLI / Testnet RPC adapter + tx_hash parser
+│   ├── audit.rs        # append-only JSONL log, quota calc, secret redaction
+│   └── tui.rs          # lightweight terminal watch mode
+└── tests/
